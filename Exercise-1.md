@@ -1,4 +1,4 @@
-Welcome to the NLP_Coursework wiki!
+![](https://github.com/akanshagoel07/NLP_Coursework/blob/main/exercise_1/nlp_ce_1_b.png)Welcome to the NLP_Coursework wiki!
 
 Questions:
 1.  	Why we use stopwords? Why stopwords are not necessary for NLP frequency distribution.
